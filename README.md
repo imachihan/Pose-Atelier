@@ -1,7 +1,5 @@
 # Pose Atelier · 姿势工作台
 
-
-CSP的模型参考太尼玛卡了，这是网页的人体参考。
 本项目代码可以随意更改，除去分发原版项目外，借用它和完善它等工作不需要署名。
 
 [在线打开姿势工作台](https://imachihan.github.io/Pose-Atelier/) · [查看收起侧栏后的界面](Collapsed.png)
